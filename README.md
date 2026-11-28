@@ -294,9 +294,10 @@ Plataforma ambiental para registro de denúncias e relatos relacionados à prote
 
 ---
 
+
 <div align="center">
 
-### ⭐ CONSTRUÍDO COM CÓDIGO E CRIATIVIDADE
+### ⭐ BUILT WITH CODE & CREATIVITY
 
 *Exploring ideas. Building projects. Creating solutions.*
 
