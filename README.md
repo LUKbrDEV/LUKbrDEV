@@ -132,7 +132,7 @@ Ferramenta para recuperação de arquivos em HDs formatados, utilizando varredur
 
 **Versão:** 2.0
 
-<a href="https://github.com/LUKbrDEV/LukRecovery/releases/latest/download/LukRecovery-Setup.exe">
+<a href="https://github.com/LUKbrDEV/LukRecovery/releases/download/v2.0/LukRecovery-2.0.exe">
 <img src="https://img.shields.io/badge/BAIXAR_APLICATIVO-39FF14?style=flat-square&logo=windows&logoColor=black"/>
 </a>
 
