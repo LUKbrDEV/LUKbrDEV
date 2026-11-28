@@ -1,6 +1,6 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:101F38,100:071B2E&height=190&section=header&text=LUKbrDEV&fontSize=65&fontColor=00C8FF&fontAlignY=40&animation=fadeIn&desc=SOFTWARE%20DEVELOPER&descSize=17&descColor=FFFFFF&descAlignY=75"/>
+<img src="./assets/banner.png" width="100%" />
 
 </div>
 
@@ -272,7 +272,7 @@ Plataforma ambiental para registro de denúncias e relatos relacionados à prote
 
 ---
 
-## 📊 GITHUB STATISTICS
+## 📊 ESTATÍSTICAS DO GITHUB
 
 <div align="center">
 
@@ -284,7 +284,7 @@ Plataforma ambiental para registro de denúncias e relatos relacionados à prote
 
 ---
 
-## 🐢 CONTRIBUTION ACTIVITY
+## 🐢 ATIVIDADE DE CONTRIBUIÇÃO
 
 <div align="center">
 
@@ -296,7 +296,7 @@ Plataforma ambiental para registro de denúncias e relatos relacionados à prote
 
 <div align="center">
 
-### ⭐ BUILT WITH CODE & CREATIVITY
+### ⭐ CONSTRUÍDO COM CÓDIGO E CRIATIVIDADE
 
 *Exploring ideas. Building projects. Creating solutions.*
 
