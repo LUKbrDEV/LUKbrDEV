@@ -1,0 +1,23 @@
+LUKbrDEV — GitHub Profile README
+
+COMO PUBLICAR
+1. Extraia o ZIP.
+2. Abra a pasta LUKbrDEV-pixel-profile.
+3. Copie README.md e a pasta assets para a raiz do repositório especial LUKbrDEV.
+4. Faça commit e push.
+
+Estrutura:
+README.md
+assets/
+  banner.png
+  coin.png
+  mushroom.png
+  question-block.png
+  pipe.png
+  star.png
+
+IMPORTANTE
+- O banner é original e já está incluído.
+- Os sprites são pixel art originais simples, sem usar imagens oficiais do Mario.
+- Ajuste os links dos projetos para os repositórios individuais quando confirmar os nomes exatos.
+- Estatísticas e gráfico de atividade são carregados de serviços externos.
