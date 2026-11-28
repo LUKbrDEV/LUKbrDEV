@@ -288,7 +288,7 @@ Plataforma ambiental para registro de denúncias e relatos relacionados à prote
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LUKbrDEV&bg_color=050816&color=00C8FF&line=39FF14&point=FFB800&area=true&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LUKbrDEV&bg_color=050816&color=00C8FF&line=39FF14&point=FFB800&area=true&hide_border=true" width="100%"/>
 
 </div>
 
